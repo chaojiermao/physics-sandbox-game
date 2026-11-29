@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #22303c;
+  color: #22303c;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+#wrap { max-width: 1640px; margin: 0 auto; padding: 10px 16px 20px; }
+header { display: flex; align-items: baseline; gap: 14px; color: #f2f6f8; }
+header h1 { margin: 0; font-size: 30px; letter-spacing: 3px; }
+header .tag { margin: 0; color: #b9c9d4; font-size: 15px; }
+#toolbar {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  background: rgba(255,255,255,0.94); border-radius: 12px;
+  padding: 8px; margin: 10px 0;
+}
+.tool, .ctl {
+  border: 2px solid #d5dee5; background: #fff; border-radius: 9px;
+  padding: 7px 11px; font-size: 14px; cursor: pointer; color: #22303c;
+}
+.tool:hover, .ctl:hover { border-color: #4da3d8; }
+.tool.active { background: #e4572e; color: #fff; border-color: #e4572e; }
+.sep { width: 2px; height: 26px; background: #d5dee5; margin: 0 4px; }
+.gravity { font-size: 13px; color: #44586a; display: flex; align-items: center; gap: 6px; }
+#stage { display: flex; gap: 12px; align-items: stretch; }
+canvas {
+  width: min(1240px, 76vw); height: auto; display: block;
+  border-radius: 12px; background: #dff3ff; touch-action: none;
+}
+#goals {
+  flex: 1; min-width: 240px; background: rgba(255,255,255,0.94);
+  border-radius: 12px; padding: 14px 16px;
+}
+#goals h2 { margin: 0 0 10px; font-size: 18px; letter-spacing: 1px; }
+.goal {
+  background: #eef3f6; border-radius: 8px; padding: 9px 11px;
+  margin-bottom: 8px; font-size: 14px;
+}
+.goal.done { background: #ffe98a; font-weight: 700; }
+#score { font-size: 26px; font-weight: 800; margin: 12px 0 6px; color: #e4572e; }
+.howto { font-size: 13px; line-height: 1.5; color: #44586a; }
+footer { color: #b9c9d4; font-size: 13px; margin-top: 10px; }

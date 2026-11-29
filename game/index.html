@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — a physics sandbox</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>TUMBLEWORKS</h1>
+    <p class="tag">Build it. Break it. Launch it. A physics sandbox.</p>
+  </header>
+  <div id="toolbar" role="toolbar" aria-label="Build tools">
+    <button class="tool active" data-tool="block" title="Block (1) — drag to size">🧱 Block</button>
+    <button class="tool" data-tool="ball" title="Ball (2) — click to drop">⚽ Ball</button>
+    <button class="tool" data-tool="plank" title="Plank (3) — drag to size">🪵 Plank</button>
+    <button class="tool" data-tool="wheel" title="Wheel (4) — click to drop">🛞 Wheel</button>
+    <button class="tool" data-tool="spring" title="Spring (5) — drag body to body">🌀 Spring</button>
+    <button class="tool" data-tool="rope" title="Rope (6) — drag body to body">🪢 Rope</button>
+    <button class="tool" data-tool="bomb" title="Bomb (7) — click to plant">💣 Bomb</button>
+    <button class="tool" data-tool="fan" title="Fan (8) — click to place">🌀 Fan</button>
+    <button class="tool" data-tool="grab" title="Grab (9) — drag bodies">✋ Grab</button>
+    <button class="tool" data-tool="eraser" title="Eraser (0) — click to remove">🧽 Eraser</button>
+    <span class="sep"></span>
+    <button id="pause" class="ctl">⏸ Pause</button>
+    <button id="undo" class="ctl">↩ Undo</button>
+    <button id="reset" class="ctl">↺ Reset</button>
+    <button id="sound" class="ctl">🔊 Sound</button>
+    <label class="gravity">Gravity <span id="gravity-label">1.0×</span>
+      <input id="gravity" type="range" min="0.2" max="2" step="0.1" value="1">
+    </label>
+  </div>
+  <div id="stage">
+    <canvas id="game" width="1600" height="900"></canvas>
+    <aside id="goals">
+      <h2>Goals</h2>
+      <div class="goal" id="goal-tower">Tower: crown still up</div>
+      <div class="goal" id="goal-rover">Rover: best 0 m (+0)</div>
+      <div class="goal" id="goal-free">Free Build: 0 parts placed</div>
+      <div id="score">Score 0</div>
+      <p class="howto">Drive the rover with <b>← →</b> or <b>A / D</b>. Space pauses. R resets. U undoes. Keys 1–0 pick tools.</p>
+      <p class="howto">Knock the crown off the tower for +500. Launch the rover off the ramp — every metre is +5.</p>
+    </aside>
+  </div>
+  <footer><span id="hint">drag to size</span> · Tumbleworks — an original physics sandbox, built for make.fun</footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
